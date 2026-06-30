@@ -20,7 +20,7 @@ definition(
     iconX2Url:   "",
     singleInstance: true,
     version:     "1.0.0",
-    importUrl:   ""
+    importUrl:   "https://raw.githubusercontent.com/craigspree/hubitat-drivers/main/kumo-cloud/KumoCloudConnect.groovy"
 )
 
 preferences {

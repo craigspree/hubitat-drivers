@@ -16,7 +16,7 @@ metadata {
         namespace: "kumocloud",
         author:    "craigspree",
         version:   "1.0.0",
-        importUrl: ""
+        importUrl: "https://raw.githubusercontent.com/craigspree/hubitat-drivers/main/kumo-cloud/KumoCloudDevice.groovy"
     ) {
         capability "Thermostat"
         capability "TemperatureMeasurement"
